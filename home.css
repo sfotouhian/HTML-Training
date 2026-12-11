@@ -1,14 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+
 .p{
     color: blue;
 }
 body{
     background-color: #a8a87c;
+    font-family: 'Bebas Neue', cursive; letter-spacing: 1px;
 }
 
 .heading{
     color: #ce4d4d;
     text-align: center;
     font-size: 50px;
+
 }
 
 .project-container{
