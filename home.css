@@ -6,10 +6,19 @@ p{
     color: rgb(167, 89, 26);
     text-wrap: wrap;
 }
+
 body{
     background-color: #a8a87c;
-    font-family: 'Bebas Neue', cursive; letter-spacing: 1px;
+    font-family: 'Bebas Neue', cursive; 
+    letter-spacing: 1px;
 }
+
+h1{
+    color: #744dce;
+    text-align: center;
+    font-size: clamp(30px, 5vw, 50px);
+}
+
 
 .heading{
     color: #ce4d4d;
@@ -44,3 +53,30 @@ body{
     align-items: left;
     wrap: wrap;
 }
+
+.project-cards:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease-out;
+}
+
+
+.button_secondary{
+    background-color: #ce4d4d;
+    color: white;
+    padding: 16px 20px;
+    border: 1px solid #ce4d4d;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.button_secondary:hover{
+    background-color: #ffffff;
+    color: #ce4d4d;
+    padding: 16px 20px;
+    border: 1px solid #ce4d4d;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
